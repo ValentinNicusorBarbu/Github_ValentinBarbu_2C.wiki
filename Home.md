@@ -13,6 +13,6 @@ En la siguiente guía encontrarás de forma detallada los pasos a seguir para po
 2. Al entrar en *New Londo Ruin* dirigirse hacia la derecha y usar la llave maestra para acceder al *Dragon Valley*.
 3. Avanzar recto hasta pasar al dragón maldito y encontrar los dragones de rayo que guardan un puente.
 4. Sin cruzar el puente dirigirse hacia la derecha donde habrá un ascensor que sube a una cueva con una hoguera.
-5. Salir de la cueva, matar al caballero negro y lootear el cuerpo para conseguir *Grass Crest Shield*.
+5. Salir de la cueva, matar al *[Black Knight](Black%20Knight)* y lootear el cuerpo para conseguir *Grass Crest Shield*.
 6. Rezar para que los dioses del *RNG* decidan darte la *[Black Halberd](Black%20Knight)* y no tengas que volver a crear otro personaje.
 
