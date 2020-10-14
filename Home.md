@@ -1,15 +1,17 @@
 # DARK SOULS BUILD
 > La build más fácil que se puede encontrar en *Dark Souls*. No solo te permitirá pasarte el juego spameando el botón de ataque sino que también te concederá el poder de destrozar el ego de los más fans de esta saga.
 
-En la siguiente guía encontrarás de forma detallada los pasos a seguir para poder conseguir la build más poderosa que hay en Dark Souls sin tener que ir más allá de la primera zona importante del juego. Si estas harto de morir a manos del enemigo mas básico y que los elitistas de esta saga te digan *GIT GUD* cada vez que haces un comentario sobre este juego, esta es la build perfecta para ti. 
+En la siguiente guía encontrarás de forma detallada los pasos a seguir para poder conseguir la build más poderosa que hay en Dark Souls sin tener que ir más allá de la primera zona importante del juego. Si estas harto de morir a manos del enemigo más básico y que los elitistas de esta saga te digan *GIT GUD!* cada vez que haces un comentario sobre este juego, esta es la build perfecta para ti. 
 
 ## REQUISITOS 
-1. Pasarse al que es considerado como el primer Boss del juego *Taurus Demon*.
-2. Avanzar hasta la zona de las gárgolas y encender la hoguera de *Andre*.
-3. Gastar las almas conseguidas para llegar a tener 32 de fuerza y 18 de dexteridad. Imprescindible para poder equiparte el arma. 
+1. Elegir como regalo de inicio la *Llave maestra*. 
+2. LLegar a la hoguera de *Firelink Shrine*.
+3. Invertir las almas conseguidas en subir fuerza a 32 y dexteridad a 18 para poder equipar y usar el arma.
 
 ## DESCRIPCIÓN
-1. Una vez hayas llegado a *Firelink Shrine*
-
-
+1. Situado en la hoguera de *Firelink Shrine* baja por las escaleras y coge el ascensor que lleva a *New Londo Ruins*.
+2. Al entrar en New Londo Ruin dirigirse hacia la derecha y usar la llave maestra para acceder al **Valle de los dragones**.
+3. Avanzar recto hasta pasar al dragón maldito y encontrar los dragones de rayo que guardan un puente.
+4. Sin cruzar el puente dirigirse hacia la derecha donde habrá un ascensor que sube a una cueva con una hoguera.
+5. Salir de la cueva, matar al caballero negro y lootear el cuerpo para conseguir *Grass Crest Shield*.
 
