@@ -3,7 +3,7 @@
 
 ![](https://github.com/ValentinNicusorBarbu/Github_ValentinBarbu_2C/blob/master/Wiki%20Resources/Black_Knight_Glaive.png)
 
-La *Black Knight Glaive* es una de las varias alabardas que el jugador puede obtener dentro del juego y usar como arma para luchar contra enemigos y bosses. Esta se obtiene principalmente matando al *Black Knight* que se encuentra en *Darkroot Basin*, junto con el cuerpo que contiene el *[Grass Crest Shield](Grass%20Crest%20Shield)*.
+La *Black Knight Glaive* es una de las varias alabardas que el jugador puede obtener dentro del juego y usar como arma para luchar contra enemigos y bosses. Esta se obtiene principalmente matando al *[Black Knight](Black%20Knight)* que se encuentra en *Darkroot Basin*, junto con el cuerpo que contiene el *[Grass Crest Shield](Grass%20Crest%20Shield)*.
 
 ## ESTADÍSTICAS
 * Tiene un 20% de ser dropeada por el *Black Knight* de *Darkroot Basin*.
@@ -18,4 +18,4 @@ La *Black Knight Glaive* es una de las varias alabardas que el jugador puede obt
 3. Combina el ataque de sprint con ataques críticos (*backstab*, *parry*).
 4. Si realmente quieres usar esta build y no el caballeo no dropea la alabarda vuelve a crear otro personaje ya que no hay otra forma de conseguirla a lo largo del juego.
 
-
+[Volver a inicio](Home)
