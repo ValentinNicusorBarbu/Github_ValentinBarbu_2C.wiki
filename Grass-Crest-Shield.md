@@ -13,7 +13,7 @@ El *Grass Crest Shield* es uno de los diversos escudos que el jugador puede equi
 ![](https://github.com/ValentinNicusorBarbu/Github_ValentinBarbu_2C/blob/master/Wiki%20Resources/Tabla_Escudo.png)
 
 ## CONSEJOS
-1. El uso del escudo es exclusivo para obtener el efecto de regeneración de la estamina. Por eso es suficiente con equiparlo y usar la *Black Halberd* a dos manos para maximizar su daño.
+1. El uso del escudo es exclusivo para obtener el efecto de regeneración de la estamina. Por eso es suficiente con equiparlo y usar la *Black Knight Glaive* a dos manos para maximizar su daño.
 
 [Volver a inicio](Home)
 
