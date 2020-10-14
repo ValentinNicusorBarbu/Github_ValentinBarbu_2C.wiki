@@ -1,4 +1,7 @@
 # BLACK KNIGHT
+> Débil a caerse del mapa.
+
+![](https://github.com/ValentinNicusorBarbu/Github_ValentinBarbu_2C/blob/master/Wiki%20Resources/Black_knights.jpg.png)
 
 El caballero negro es uno de los muchos minibosses que se pueden encontrar en Dark Souls. Eso implica que son enemigos hostiles que no reaparecen tras ser matados. Durante el juego habrá diferentes caballeros negros cada uno con su set de armas y sus probabilidades de soltar su equipamiento.
 
