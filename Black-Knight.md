@@ -20,7 +20,7 @@ Great Sword Knight
 
 Halberd Knight
 * Blue Titanite Chunk (Garantizado)
-* Black Knight Halberd (20%)
+* [Black Knight Glaive](Black%20Knight%20Glaive) (20%)
 * Black Knight Shield (5%)
 
 Sword Knight
@@ -29,4 +29,6 @@ Sword Knight
 * Black Knight Shield (5%)
 
 ## CONSEJOS
-1. Para derrotar facilmente al caballero negro de la *Black Halberd* intenta tirarle fuera de los limites del mapa. Para faciliar el proceso puedes hacer *parry* a sus ataques y *backstab* cerca del borde del mapa.
+1. Para derrotar facilmente al caballero negro de la *Black Knight Glaive* intenta tirarle fuera de los limites del mapa. Para faciliar el proceso puedes hacer *parry* a sus ataques y *backstab* cerca del borde del mapa.
+
+[Volver a inicio](Home)
