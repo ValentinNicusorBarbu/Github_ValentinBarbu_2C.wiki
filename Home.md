@@ -6,7 +6,7 @@ En la siguiente guía encontrarás de forma detallada los pasos a seguir para po
 ## REQUISITOS 
 1. Elegir como regalo de inicio la *Llave maestra*. 
 2. LLegar a la hoguera de *Firelink Shrine*.
-3. Invertir las almas conseguidas en subir fuerza a 32 y dexteridad a 18 para poder equipar y usar el arma.
+3. Invertir las almas conseguidas en subir fuerza ![fuerza]() a 32 y dexteridad a 18 para poder equipar y usar el arma.
 
 ## DESCRIPCIÓN
 1. Situado en la hoguera de *Firelink Shrine* baja por las escaleras y coge el ascensor que lleva a *New Londo Ruins*.
