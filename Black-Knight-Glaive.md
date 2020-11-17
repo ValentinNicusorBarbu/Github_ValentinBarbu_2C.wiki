@@ -8,7 +8,7 @@ La *Black Knight Glaive* es una de las varias alabardas que el jugador puede obt
 ## ESTADÍSTICAS
 * Tiene un 20% de ser dropeada por el *Black Knight* de *Darkroot Basin*.
 * Se puede mejorar en todos los herreros del juego y con la *Weapon Smithbox*.
-* Cada mejora básica escala el arma un 44% en fuerza y un 2% en dexteridad.
+* Cada mejora básica escala el arma un 44% en fuerza ![](https://github.com/ValentinNicusorBarbu/Github_ValentinBarbu_2C/blob/master/Wiki%20Resources/strength_dark_souls.jpg) y un 2% en dexteridad ![](https://github.com/ValentinNicusorBarbu/Github_ValentinBarbu_2C/blob/master/Wiki%20Resources/dexterity_dark_souls.jpg).
 
 ![](https://github.com/ValentinNicusorBarbu/Github_ValentinBarbu_2C/blob/master/Wiki%20Resources/Tabla_Halberd.png)
 
